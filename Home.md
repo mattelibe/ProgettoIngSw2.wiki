@@ -1,0 +1,4 @@
+Welcome to the ProgettoIngSw2 wiki!
+I creatori del progetto sono Matteo Liberato (mattelibe) e Davide Benda (Hotai04), durante la creazione del progetto è stata seguita una strategia Git principalmente master only con la creazione di un branch per lavorare sul backend nella fase finale, il lavoro è stato basato su una comunicazione continua e frequente tramite Telegram, Google Hangouts, Skype e TeamSpeak, con solo un periodo di pausa dovuto alle vacanze di Pasqua e alle prove intermedie.
+
+Gli user case sono trovabili a https://trello.com/b/uNRZFIO8/progetto-ing-sw-2
