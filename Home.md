@@ -4,4 +4,4 @@ I creatori del progetto sono Matteo Liberato (mattelibe) e Davide Benda (Hotai04
 
 Gli user case sono trovabili a https://trello.com/b/uNRZFIO8/progetto-ing-sw-2
 
-Il deploy su Heroku è trovabile a https://dashboard.heroku.com/apps/prog-ing-sw2
+Il deploy su Heroku è trovabile a https://intense-chamber-67327.herokuapp.com/
