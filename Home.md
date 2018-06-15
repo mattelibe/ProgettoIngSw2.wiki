@@ -5,3 +5,5 @@ I creatori del progetto sono Matteo Liberato (mattelibe) e Davide Benda (Hotai04
 Gli user case sono trovabili a https://trello.com/b/uNRZFIO8/progetto-ing-sw-2
 
 Il deploy su Heroku è trovabile a https://cryptic-bayou-64886.herokuapp.com/ (la sezione mail per fattori di sicurezza di google viene bloccata ma tramite localhost è possibile verificare l'effettivo funzionamento)
+
+Per effettuare i casi di test usare il comando npm test
