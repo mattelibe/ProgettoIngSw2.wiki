@@ -6,7 +6,7 @@ I creatori del progetto sono Matteo Liberato (mattelibe) e Davide Benda (Hotai04
 
 Link di Apiary: https://matteoliberato.docs.apiary.io/#
 
-Gli user case sono trovabili a https://trello.com/b/uNRZFIO8/progetto-ing-sw-2
+Gli user case sono trovabili a: https://trello.com/b/uNRZFIO8/progetto-ing-sw-2
 
 Il deploy su Heroku è trovabile a https://evening-stream-95878.herokuapp.com/ (la sezione mail per fattori di sicurezza di google viene bloccata ma tramite localhost è possibile verificare l'effettivo funzionamento)
 
