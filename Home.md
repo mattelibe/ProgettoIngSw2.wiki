@@ -8,7 +8,7 @@ Descrizione:
 Il nostro progetto consiste in uno strumento online che funge da FAQ riguardante vari argomenti legati all'università, con possibilità di richiedere domande e aggiungere risposte e localizzare o contattare le segreterie.
 
 Lavorazione:
-Durante la creazione del progetto è stata seguita una strategia Git principalmente master only con la creazione di un branch per lavorare sul backend e sul deploy su Heroku nella fase finale, il lavoro è stato basato su una comunicazione continua e frequente tramite Telegram, Google Hangouts, Skype e TeamSpeak, con solo un periodo di pausa dovuto alle vacanze di Pasqua e alle prove intermedie.
+Durante la creazione del progetto è stata seguita una strategia Git principalmente master only con la creazione di un branch per lavorare sul backend e sul deploy su Heroku nella fase finale, il lavoro è stato basato su una comunicazione continua e frequente tramite Telegram, Google Hangouts, Skype e TeamSpeak, con solo due periodi di pausa dovuto alle vacanze di Pasqua con le prove intermedie e alla sessione estiva.
 
 Link di Apiary: https://matteoliberato.docs.apiary.io/#
 
