@@ -14,6 +14,6 @@ Link di Apiary: https://matteoliberato.docs.apiary.io/#
 
 Link degli user case: https://trello.com/b/uNRZFIO8/progetto-ing-sw-2
 
-Link del deploy su Heroku: https://evening-stream-95878.herokuapp.com/ (la sezione mail per fattori di sicurezza di google viene bloccata ma tramite localhost è possibile verificare l'effettivo funzionamento)
+Link del deploy su Heroku: https://whispering-lake-47324.herokuapp.com/ (la sezione mail per fattori di sicurezza di google viene bloccata ma tramite localhost è possibile verificare l'effettivo funzionamento)
 
 Per avviare il server in locale usare il comando node index.js e per effettuare i casi di test usare il comando npm test.
